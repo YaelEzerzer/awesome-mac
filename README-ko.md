@@ -1517,6 +1517,7 @@ Awesome Mac
 * [Textream](https://textream.fka.dev) - 실시간 단어 추적과 음성 활성화 스크롤링 기능을 갖춘 무료 텔레프롬프터. [![][OSS]](https://github.com/f/textream) ![][FREE]
 * [Timing](https://timingapp.com/) - 자동으로 시간을 기록하고 작업 분석을 돕는 도구.
 * [Trace](https://github.com/lxyeternal/Trace) - 앱, 창, 파일, 웹 페이지를 자동으로 기록하는 시간 추적기로, 모든 데이터는 Mac에만 저장됩니다. [![][OSS]](https://github.com/lxyeternal/Trace) ![][FREE]
+* [Treadle](https://gettreadle.com) - Claude, Codex, git, 캘린더, Notion에서 한 작업을 바탕으로 스스로 최신 상태를 유지하는 프로젝트 보드.
 * [TripleClick](https://github.com/wilu222/tripleclick) - 트랙패드 세 손가락 클릭을 가운데 클릭으로 바꿔 주고 가운데 버튼 드래그도 지원하는 오픈 소스 메뉴 바 도구. [![][OSS]](https://github.com/wilu222/tripleclick) ![][FREE]
 * [Desktop Control](https://desktopctl.com/) - 화면, 마우스, 키보드로 모든 앱을 제어할 수 있는 AI 에이전트용 로컬 CLI 도구. [![][OSS]](https://github.com/yaroshevych/desktopctl) ![][FREE]
 * [DevUtils.app](https://devutils.com/) - 자주 쓰는 데이터 포맷 변환과 디버깅을 모아둔 개발자 도구 상자. ![][FREE] [![][APP]](https://apps.apple.com/us/app/devutils-app/id1533756032?platform=mac)
